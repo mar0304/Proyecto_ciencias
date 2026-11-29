@@ -1,6 +1,3 @@
 {
-  "python.defaultInterpreterPath": "${workspaceFolder}/env_señas/Scripts/python.exe",
-  "python.analysis.extraPaths": [
-    "${workspaceFolder}/env_señas/Lib/site-packages"
-  ]
+  "python.defaultInterpreterPath": "C:\\Users\\tomas\\AppData\\Local\\Programs\\Python\\Python310\\python.exe"
 }
