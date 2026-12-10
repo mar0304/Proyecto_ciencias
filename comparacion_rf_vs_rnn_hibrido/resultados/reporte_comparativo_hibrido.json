@@ -1,0 +1,196 @@
+{
+    "dataset": "dataset_hibrido_lsch_asl",
+    "clases": [
+        "chao",
+        "comer",
+        "como estai",
+        "gracias",
+        "hola",
+        "nada",
+        "no",
+        "porfa",
+        "si",
+        "tomar",
+        "wena po"
+    ],
+    "muestras_train": 948,
+    "muestras_test": 87,
+    "random_forest": {
+        "accuracy": 0.7816091954022989,
+        "f1_score_macro": 0.7446915635708939,
+        "precision_macro": 0.7630591630591631,
+        "recall_macro": 0.7840909090909091,
+        "tiempo_entrenamiento_s": 1.3008301258087158,
+        "latencia_inferencia_ms": 1.0629330558338386,
+        "classification_report": {
+            "chao": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 8.0
+            },
+            "comer": {
+                "precision": 0.8888888888888888,
+                "recall": 1.0,
+                "f1-score": 0.9411764705882353,
+                "support": 8.0
+            },
+            "como estai": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 7.0
+            },
+            "gracias": {
+                "precision": 0.8,
+                "recall": 0.5,
+                "f1-score": 0.6153846153846154,
+                "support": 8.0
+            },
+            "hola": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 8.0
+            },
+            "nada": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 8.0
+            },
+            "no": {
+                "precision": 1.0,
+                "recall": 0.375,
+                "f1-score": 0.5454545454545454,
+                "support": 8.0
+            },
+            "porfa": {
+                "precision": 0.6,
+                "recall": 0.75,
+                "f1-score": 0.6666666666666666,
+                "support": 8.0
+            },
+            "si": {
+                "precision": 0.5333333333333333,
+                "recall": 1.0,
+                "f1-score": 0.6956521739130435,
+                "support": 8.0
+            },
+            "tomar": {
+                "precision": 0.5714285714285714,
+                "recall": 1.0,
+                "f1-score": 0.7272727272727273,
+                "support": 8.0
+            },
+            "wena po": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 8.0
+            },
+            "accuracy": 0.7816091954022989,
+            "macro avg": {
+                "precision": 0.7630591630591631,
+                "recall": 0.7840909090909091,
+                "f1-score": 0.7446915635708939,
+                "support": 87.0
+            },
+            "weighted avg": {
+                "precision": 0.7603357051632914,
+                "recall": 0.7816091954022989,
+                "f1-score": 0.7417569838418238,
+                "support": 87.0
+            }
+        }
+    },
+    "rnn_lstm": {
+        "accuracy": 0.7011494252873564,
+        "f1_score_macro": 0.6687474690439117,
+        "precision_macro": 0.6665584415584416,
+        "recall_macro": 0.7045454545454546,
+        "tiempo_entrenamiento_s": 37.796281814575195,
+        "latencia_inferencia_ms": 0.7162724418201666,
+        "classification_report": {
+            "chao": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 8.0
+            },
+            "comer": {
+                "precision": 0.4,
+                "recall": 0.5,
+                "f1-score": 0.4444444444444444,
+                "support": 8.0
+            },
+            "como estai": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 7.0
+            },
+            "gracias": {
+                "precision": 0.5,
+                "recall": 0.25,
+                "f1-score": 0.3333333333333333,
+                "support": 8.0
+            },
+            "hola": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 8.0
+            },
+            "nada": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 8.0
+            },
+            "no": {
+                "precision": 0.6666666666666666,
+                "recall": 0.5,
+                "f1-score": 0.5714285714285714,
+                "support": 8.0
+            },
+            "porfa": {
+                "precision": 0.8571428571428571,
+                "recall": 0.75,
+                "f1-score": 0.8,
+                "support": 8.0
+            },
+            "si": {
+                "precision": 0.5333333333333333,
+                "recall": 1.0,
+                "f1-score": 0.6956521739130435,
+                "support": 8.0
+            },
+            "tomar": {
+                "precision": 0.5,
+                "recall": 0.875,
+                "f1-score": 0.6363636363636364,
+                "support": 8.0
+            },
+            "wena po": {
+                "precision": 0.875,
+                "recall": 0.875,
+                "f1-score": 0.875,
+                "support": 8.0
+            },
+            "accuracy": 0.7011494252873564,
+            "macro avg": {
+                "precision": 0.6665584415584416,
+                "recall": 0.7045454545454546,
+                "f1-score": 0.6687474690439117,
+                "support": 87.0
+            },
+            "weighted avg": {
+                "precision": 0.6627257799671593,
+                "recall": 0.7011494252873564,
+                "f1-score": 0.6649399686880946,
+                "support": 87.0
+            }
+        }
+    }
+}
